@@ -114,3 +114,9 @@ The detailed testing report is available in the Testing-Reports folder.
 - tests/ – Playwright automation tests
 - Testing-Reports/ – Testing report
 - package.json – Project dependencies
+
+Original Project Reference
+
+The original Student Registration System was downloaded from the following GitHub repository for manual and automation testing:
+(https://github.com/greeshsutar/Student-Registration-WebApp)
+All testing activities and Playwright test cases were performed as part of this project.
