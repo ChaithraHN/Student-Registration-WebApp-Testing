@@ -80,3 +80,37 @@ How to design a responsive layout using CSS
 Purpose
 
 This project was created as part of an academic assignment to practice front-end development concepts and improve understanding of JavaScript functionality.
+
+
+## Testing
+
+This project was tested using Manual Testing and Playwright Automation.
+
+### Manual Testing
+A total of 7 manual test cases were completed successfully.
+
+- Valid student registration
+- Duplicate Student ID validation
+- Invalid contact number validation
+- Edit student details
+- Delete student record
+- Data persistence after page refresh
+
+### Automation Testing
+Playwright was used to automate 2 test cases:
+
+1. Register a student with valid details.
+2. Reject duplicate Student ID.
+
+*Result:* 2 automation test cases passed.
+
+### Testing Report
+The detailed testing report is available in the Testing-Reports folder.
+
+### Project Structure
+- index.html – Main webpage
+- style.css – Styling
+- script.js – Application functionality
+- tests/ – Playwright automation tests
+- Testing-Reports/ – Testing report
+- package.json – Project dependencies
